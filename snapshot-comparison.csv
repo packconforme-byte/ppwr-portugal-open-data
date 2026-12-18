@@ -1,0 +1,9 @@
+metric,value,unit
+foreign_snapshot_difference,321,registration_numbers
+foreign_snapshot_relative_change,47.21,percent
+foreign_numbers_present_only_december,333,registration_numbers
+foreign_numbers_present_only_september,12,registration_numbers
+foreign_numbers_in_both_lists,668,registration_numbers
+december_union,11668,registration_numbers
+december_foreign_national_overlap,0,registration_numbers
+december_foreign_share,8.58,percent
