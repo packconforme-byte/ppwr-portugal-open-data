@@ -1,0 +1,4 @@
+snapshot_month,producer_list,packaging_rows,unique_registration_numbers,duplicate_registration_rows,source_pdf_pages,source_pdf_sha256
+2026-09,foreign,680,680,0,39,c3bcc4c7b20584b43d62b10c8a7982c46eb17e0025ff61e3e95ab2eb401fed2a
+2026-12,foreign,1005,1001,4,50,88d1194ba6371b66a0747a339b8fb3092694da8b4ab9ccd6681cf1d17b8f417b
+2026-12,national,10667,10667,0,621,3ae65728995566015489bddb010c84ce0b05e4f82830a1fbf3cced8017edd785
