@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these aggregate data or method, please cite PackConforme and the underlying APA source."
+title: "PPWR context: Portugal packaging producer registration snapshots, September and December 2026"
+type: dataset
+authors:
+  - name: PackConforme
+version: 1.0.0
+date-released: "2026-12-18"
+doi: 10.5281/zenodo.25393698
+url: https://doi.org/10.5281/zenodo.25393698
+repository-code: https://github.com/packconforme-byte/ppwr-portugal-open-data
+license: CC-BY-4.0
+keywords:
+  - PPWR
+  - packaging
+  - Portugal
+  - EPR
+  - open data
