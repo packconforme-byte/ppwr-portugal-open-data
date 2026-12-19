@@ -1,0 +1,1 @@
+The original aggregate results, explanatory text and reproduction code in this release are offered under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/ . Attribute PackConforme and cite the underlying APA source. No source documents, third-party material, personal data or third-party rights are licensed by this statement.
